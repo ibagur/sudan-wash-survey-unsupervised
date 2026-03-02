@@ -1,0 +1,370 @@
+index,name_of_the_organization,camp_name,total_no_of_people_in_hh,age_of_hh_respondent,total_hh_lpd,cluster
+1,Solidarites International (SI),Camp D,9,45,128.0,1
+2,Solidarites International (SI),Camp D,7,29,288.0,1
+3,Solidarites International (SI),Camp D,6,22,768.0,1
+4,Solidarites International (SI),Camp D,4,22,96.0,1
+5,Solidarites International (SI),Camp D,6,20,32.0,1
+6,Solidarites International (SI),Camp D,4,48,48.0,1
+7,Solidarites International (SI),Camp D,10,35,152.0,1
+8,Solidarites International (SI),Camp D,11,18,128.0,1
+9,Solidarites International (SI),Camp D,10,49,108.0,0
+10,Solidarites International (SI),Camp D,5,18,64.0,1
+11,Solidarites International (SI),Camp D,9,35,240.0,1
+12,Solidarites International (SI),Camp D,2,38,80.0,1
+13,Solidarites International (SI),Camp D,5,28,192.0,1
+14,Solidarites International (SI),Camp D,6,18,96.0,1
+15,Solidarites International (SI),Camp D,8,27,192.0,1
+16,Solidarites International (SI),Camp D,5,50,105.0,1
+17,Solidarites International (SI),Camp D,10,56,1104.0,1
+18,Solidarites International (SI),Camp D,3,21,320.0,1
+19,Solidarites International (SI),Camp D,8,88,896.0,1
+20,Solidarites International (SI),Camp D,5,60,32.0,1
+21,Solidarites International (SI),Camp D,10,55,320.0,1
+22,Solidarites International (SI),Camp D,7,18,216.0,1
+23,Solidarites International (SI),Camp D,8,45,96.0,1
+24,Solidarites International (SI),Camp D,6,45,64.0,1
+25,Solidarites International (SI),Camp D,7,70,256.0,1
+26,Solidarites International (SI),Camp D,10,18,480.0,1
+27,Solidarites International (SI),Camp D,5,21,384.0,1
+28,Solidarites International (SI),Camp D,11,37,768.0,0
+29,Solidarites International (SI),Camp D,6,20,608.0,1
+30,Solidarites International (SI),Camp D,4,21,34.0,1
+31,Solidarites International (SI),Camp D,6,34,292.0,1
+32,Solidarites International (SI),Camp D,8,50,192.0,0
+33,Solidarites International (SI),Camp D,6,60,500.0,1
+34,Solidarites International (SI),Camp D,8,18,48.0,1
+35,Solidarites International (SI),Camp D,7,37,576.0,1
+36,Solidarites International (SI),Camp D,2,30,360.0,1
+37,Solidarites International (SI),Camp D,6,30,34.0,1
+38,Solidarites International (SI),Camp D,6,50,256.0,1
+39,Solidarites International (SI),Camp D,12,20,3072.0,1
+40,Solidarites International (SI),Camp D,6,40,32.0,1
+41,Solidarites International (SI),Camp D,3,24,128.0,1
+42,Solidarites International (SI),Camp D,11,26,432.0,1
+43,Solidarites International (SI),Camp D,8,35,256.0,1
+44,Solidarites International (SI),Camp D,6,57,288.0,1
+46,Solidarites International (SI),Camp D,12,50,288.0,1
+47,Solidarites International (SI),Camp D,10,35,144.0,1
+48,Solidarites International (SI),Camp D,1,22,72.0,1
+49,Solidarites International (SI),Camp D,7,27,64.0,1
+50,Solidarites International (SI),Camp D,7,32,104.0,0
+51,Solidarites International (SI),Camp D,7,60,256.0,1
+52,Solidarites International (SI),Camp D,5,65,48.0,1
+53,Solidarites International (SI),Camp D,9,20,160.0,0
+54,Solidarites International (SI),Camp D,7,25,432.0,1
+55,Solidarites International (SI),Camp D,6,32,104.0,1
+57,Solidarites International (SI),Camp D,3,24,104.0,1
+58,Solidarites International (SI),Camp D,10,43,128.0,1
+59,Solidarites International (SI),Camp D,6,26,48.0,0
+60,Solidarites International (SI),Camp D,8,20,1152.0,1
+61,Solidarites International (SI),Camp D,9,35,124.0,0
+62,Solidarites International (SI),Camp D,4,30,128.0,1
+63,Solidarites International (SI),Camp D,8,20,56.0,0
+64,Solidarites International (SI),Camp D,4,23,128.0,1
+65,Solidarites International (SI),Camp D,5,65,128.0,1
+66,Solidarites International (SI),Camp D,4,55,128.0,1
+67,Solidarites International (SI),Camp D,4,65,240.0,1
+68,Solidarites International (SI),Camp D,3,30,96.0,1
+69,Solidarites International (SI),Camp D,0,38,64.0,1
+70,Solidarites International (SI),Camp D,7,28,240.0,1
+71,Solidarites International (SI),Camp D,7,37,64.0,0
+72,Solidarites International (SI),Camp D,12,20,56.0,1
+73,Solidarites International (SI),Camp D,9,20,64.0,0
+74,Solidarites International (SI),Camp D,5,18,96.0,1
+75,Solidarites International (SI),Camp D,5,45,,0
+76,Solidarites International (SI),Camp D,10,50,,1
+77,Solidarites International (SI),Camp D,5,29,64.0,1
+78,Solidarites International (SI),Camp D,6,30,76.0,0
+79,Solidarites International (SI),Camp D,3,70,32.0,1
+80,Save the Children (SCI),Camp B,8,30,32.0,0
+81,Save the Children (SCI),Camp B,7,35,262.0,0
+82,Save the Children (SCI),Camp B,6,55,16.0,0
+83,Save the Children (SCI),Camp B,8,22,120.0,0
+84,Save the Children (SCI),Camp B,8,20,48.0,0
+85,Save the Children (SCI),Camp B,7,45,192.0,0
+86,Save the Children (SCI),Camp B,9,37,192.0,0
+87,Save the Children (SCI),Camp B,8,28,64.0,0
+88,Save the Children (SCI),Camp B,8,36,,0
+89,Save the Children (SCI),Camp B,9,42,100.0,0
+90,Save the Children (SCI),Camp B,10,26,,0
+91,Save the Children (SCI),Camp B,7,22,,1
+92,Save the Children (SCI),Camp B,6,30,,0
+93,Save the Children (SCI),Camp B,8,18,120.0,1
+94,Save the Children (SCI),Camp B,8,60,80.0,0
+95,Save the Children (SCI),Camp B,7,57,80.0,0
+96,International Rescue Committee (IRC),Camp A,9,32,288.0,1
+97,International Rescue Committee (IRC),Camp A,8,35,158.0,1
+98,International Rescue Committee (IRC),Camp A,6,20,192.0,1
+99,International Rescue Committee (IRC),Camp A,4,23,112.0,1
+100,International Rescue Committee (IRC),Camp A,3,25,128.0,1
+101,International Rescue Committee (IRC),Camp A,8,21,324.0,1
+102,International Rescue Committee (IRC),Camp A,9,26,240.0,1
+103,International Rescue Committee (IRC),Camp A,6,35,80.0,0
+104,International Rescue Committee (IRC),Camp A,6,40,48.0,0
+105,International Rescue Committee (IRC),Camp A,2,20,32.0,1
+106,International Rescue Committee (IRC),Camp A,6,19,,1
+107,International Rescue Committee (IRC),Camp A,23,54,240.0,0
+108,International Rescue Committee (IRC),Camp A,7,30,64.0,1
+109,International Rescue Committee (IRC),Camp A,4,29,24.0,0
+110,Triangle Generation Humanitaire (TGH),Camp C,11,36,96.0,0
+111,Triangle Generation Humanitaire (TGH),Camp C,13,24,112.0,0
+112,Triangle Generation Humanitaire (TGH),Camp C,11,40,128.0,0
+113,Triangle Generation Humanitaire (TGH),Camp C,5,61,112.0,0
+114,Triangle Generation Humanitaire (TGH),Camp C,8,28,96.0,0
+115,Triangle Generation Humanitaire (TGH),Camp C,3,45,32.0,0
+116,Triangle Generation Humanitaire (TGH),Camp C,8,40,48.0,0
+117,Triangle Generation Humanitaire (TGH),Camp C,12,22,64.0,0
+118,Triangle Generation Humanitaire (TGH),Camp C,7,20,16.0,0
+119,Triangle Generation Humanitaire (TGH),Camp C,9,43,32.0,0
+120,Triangle Generation Humanitaire (TGH),Camp C,9,19,128.0,0
+121,Triangle Generation Humanitaire (TGH),Camp C,9,29,176.0,0
+122,Triangle Generation Humanitaire (TGH),Camp C,7,45,160.0,1
+123,Triangle Generation Humanitaire (TGH),Camp C,9,49,272.0,1
+124,Triangle Generation Humanitaire (TGH),Camp C,11,35,224.0,0
+125,Triangle Generation Humanitaire (TGH),Camp C,6,50,16.0,1
+126,Triangle Generation Humanitaire (TGH),Camp C,6,19,16.0,0
+127,Triangle Generation Humanitaire (TGH),Camp C,7,27,16.0,0
+128,Triangle Generation Humanitaire (TGH),Camp C,8,25,144.0,0
+129,Triangle Generation Humanitaire (TGH),Camp C,8,35,32.0,1
+130,Triangle Generation Humanitaire (TGH),Camp C,4,29,64.0,0
+131,Triangle Generation Humanitaire (TGH),Camp C,9,70,96.0,0
+132,Triangle Generation Humanitaire (TGH),Camp C,9,33,48.0,0
+133,Triangle Generation Humanitaire (TGH),Camp C,19,38,32.0,0
+134,Triangle Generation Humanitaire (TGH),Camp C,9,45,272.0,1
+135,Triangle Generation Humanitaire (TGH),Camp C,8,35,48.0,0
+136,Triangle Generation Humanitaire (TGH),Camp C,7,23,16.0,0
+137,Triangle Generation Humanitaire (TGH),Camp C,12,55,32.0,0
+138,Triangle Generation Humanitaire (TGH),Camp C,12,21,32.0,0
+139,Triangle Generation Humanitaire (TGH),Camp C,4,24,32.0,0
+140,Triangle Generation Humanitaire (TGH),Camp C,7,65,32.0,0
+141,Triangle Generation Humanitaire (TGH),Camp C,5,25,32.0,0
+142,Triangle Generation Humanitaire (TGH),Camp C,9,60,32.0,0
+143,Triangle Generation Humanitaire (TGH),Camp C,8,80,112.0,0
+144,Triangle Generation Humanitaire (TGH),Camp C,7,40,32.0,1
+145,Triangle Generation Humanitaire (TGH),Camp C,6,26,16.0,0
+146,Triangle Generation Humanitaire (TGH),Camp C,6,21,48.0,0
+147,Triangle Generation Humanitaire (TGH),Camp C,8,40,32.0,0
+148,Triangle Generation Humanitaire (TGH),Camp C,7,30,48.0,0
+149,Triangle Generation Humanitaire (TGH),Camp C,9,43,96.0,1
+150,Solidarites International (SI),Camp D,3,28,120.0,1
+151,Solidarites International (SI),Camp D,11,40,112.0,1
+152,Solidarites International (SI),Camp D,10,35,252.0,0
+153,Solidarites International (SI),Camp D,9,22,192.0,0
+154,Solidarites International (SI),Camp D,11,19,192.0,1
+155,Solidarites International (SI),Camp D,9,37,96.0,0
+156,Solidarites International (SI),Camp D,4,25,64.0,0
+157,Solidarites International (SI),Camp D,5,20,32.0,0
+158,Solidarites International (SI),Camp D,4,28,48.0,1
+159,Solidarites International (SI),Camp D,6,30,48.0,1
+160,Solidarites International (SI),Camp D,6,25,26.0,1
+161,Solidarites International (SI),Camp D,6,37,64.0,1
+162,Solidarites International (SI),Camp D,6,30,32.0,1
+163,Solidarites International (SI),Camp D,5,32,32.0,1
+164,Solidarites International (SI),Camp D,6,47,,1
+165,Solidarites International (SI),Camp D,6,30,32.0,1
+166,Solidarites International (SI),Camp D,6,43,,1
+167,Solidarites International (SI),Camp D,3,21,16.0,1
+168,Solidarites International (SI),Camp D,6,26,32.0,1
+169,Solidarites International (SI),Camp D,6,66,32.0,0
+170,Solidarites International (SI),Camp D,6,22,64.0,0
+171,Solidarites International (SI),Camp D,5,50,32.0,0
+172,Solidarites International (SI),Camp D,6,35,32.0,1
+173,Solidarites International (SI),Camp D,10,27,840.0,1
+174,Solidarites International (SI),Camp D,14,20,720.0,1
+175,Solidarites International (SI),Camp D,6,48,186.0,1
+176,Solidarites International (SI),Camp D,6,24,128.0,1
+177,Solidarites International (SI),Camp D,6,54,256.0,1
+178,Solidarites International (SI),Camp D,6,34,32.0,0
+179,Solidarites International (SI),Camp D,5,80,320.0,1
+180,Solidarites International (SI),Camp D,11,35,50.0,0
+181,Solidarites International (SI),Camp D,8,36,432.0,1
+182,Solidarites International (SI),Camp D,5,40,192.0,1
+183,Solidarites International (SI),Camp D,7,67,32.0,0
+184,Solidarites International (SI),Camp D,9,35,64.0,1
+185,Solidarites International (SI),Camp D,8,19,32.0,1
+186,Solidarites International (SI),Camp D,5,23,160.0,0
+187,Solidarites International (SI),Camp D,6,75,72.0,0
+188,Solidarites International (SI),Camp D,12,50,96.0,1
+189,Solidarites International (SI),Camp D,6,32,49.0,0
+190,Solidarites International (SI),Camp D,9,50,768.0,0
+191,Solidarites International (SI),Camp D,3,20,128.0,1
+192,Solidarites International (SI),Camp D,6,45,144.0,1
+193,Solidarites International (SI),Camp D,7,30,96.0,1
+194,Solidarites International (SI),Camp D,7,20,128.0,1
+195,Solidarites International (SI),Camp D,9,40,96.0,1
+196,Solidarites International (SI),Camp D,4,22,320.0,1
+197,Solidarites International (SI),Camp D,8,50,320.0,1
+198,Solidarites International (SI),Camp D,8,26,128.0,1
+199,Solidarites International (SI),Camp D,0,26,128.0,1
+200,Solidarites International (SI),Camp D,0,30,128.0,1
+201,Solidarites International (SI),Camp D,5,50,320.0,1
+202,Solidarites International (SI),Camp D,6,62,64.0,1
+203,Solidarites International (SI),Camp D,4,28,80.0,1
+204,Solidarites International (SI),Camp D,8,40,64.0,1
+205,Solidarites International (SI),Camp D,7,45,64.0,0
+206,Solidarites International (SI),Camp D,3,40,128.0,1
+207,Solidarites International (SI),Camp D,3,25,128.0,1
+208,Solidarites International (SI),Camp D,4,28,48.0,1
+209,Solidarites International (SI),Camp D,8,50,192.0,1
+210,Solidarites International (SI),Camp D,7,32,144.0,1
+211,Solidarites International (SI),Camp D,8,40,48.0,1
+212,Solidarites International (SI),Camp D,6,40,128.0,1
+213,Solidarites International (SI),Camp D,9,38,128.0,0
+214,Solidarites International (SI),Camp D,4,28,64.0,1
+215,Solidarites International (SI),Camp D,9,36,256.0,1
+216,Solidarites International (SI),Camp D,5,32,128.0,1
+217,Solidarites International (SI),Camp D,6,18,64.0,0
+218,Solidarites International (SI),Camp D,6,37,64.0,0
+219,Solidarites International (SI),Camp D,4,22,64.0,1
+220,Solidarites International (SI),Camp D,6,33,64.0,0
+221,Solidarites International (SI),Camp D,4,25,136.0,0
+222,Solidarites International (SI),Camp D,4,35,64.0,0
+223,Solidarites International (SI),Camp D,6,27,96.0,0
+224,Solidarites International (SI),Camp D,8,18,304.0,0
+225,Solidarites International (SI),Camp D,5,60,136.0,0
+226,Solidarites International (SI),Camp D,6,24,64.0,0
+227,Solidarites International (SI),Camp D,6,40,128.0,1
+228,Solidarites International (SI),Camp D,6,30,192.0,1
+229,Solidarites International (SI),Camp D,10,40,256.0,1
+230,Solidarites International (SI),Camp D,3,23,64.0,1
+231,Solidarites International (SI),Camp D,5,27,64.0,1
+232,Solidarites International (SI),Camp D,3,25,192.0,1
+233,Solidarites International (SI),Camp D,5,45,512.0,1
+234,Solidarites International (SI),Camp D,2,66,32.0,1
+235,Solidarites International (SI),Camp D,5,30,288.0,1
+236,Solidarites International (SI),Camp D,6,40,16.0,1
+237,Solidarites International (SI),Camp D,7,36,32.0,1
+238,Save the Children (SCI),Camp B,5,30,,0
+239,Save the Children (SCI),Camp B,6,25,32.0,0
+240,Save the Children (SCI),Camp B,8,35,32.0,0
+241,Save the Children (SCI),Camp B,6,40,60.0,0
+242,Save the Children (SCI),Camp B,10,40,58.0,0
+243,Save the Children (SCI),Camp B,4,45,64.0,0
+244,Save the Children (SCI),Camp B,5,55,54.0,0
+245,Save the Children (SCI),Camp B,7,32,109.0,0
+246,Save the Children (SCI),Camp B,5,56,32.0,0
+247,Save the Children (SCI),Camp B,6,60,64.0,0
+248,Save the Children (SCI),Camp B,8,27,34.0,0
+249,Save the Children (SCI),Camp B,6,35,54.0,0
+250,Save the Children (SCI),Camp B,7,46,144.0,0
+251,Save the Children (SCI),Camp B,7,25,64.0,0
+252,Save the Children (SCI),Camp B,7,45,40.0,0
+253,Save the Children (SCI),Camp B,4,23,228.0,0
+254,Save the Children (SCI),Camp B,10,55,80.0,1
+255,Save the Children (SCI),Camp B,9,37,92.0,0
+256,Save the Children (SCI),Camp B,8,20,76.0,0
+257,Save the Children (SCI),Camp B,7,19,144.0,1
+258,Save the Children (SCI),Camp B,7,30,102.0,0
+259,Save the Children (SCI),Camp B,8,25,96.0,0
+260,Save the Children (SCI),Camp B,10,40,64.0,0
+261,Save the Children (SCI),Camp B,14,50,64.0,0
+262,Save the Children (SCI),Camp B,7,20,80.0,1
+263,Save the Children (SCI),Camp B,8,48,636.0,0
+264,Triangle Generation Humanitaire (TGH),Camp C,12,25,64.0,0
+265,Triangle Generation Humanitaire (TGH),Camp C,8,47,64.0,0
+266,Triangle Generation Humanitaire (TGH),Camp C,12,26,120.0,0
+267,Triangle Generation Humanitaire (TGH),Camp C,9,40,144.0,0
+268,Triangle Generation Humanitaire (TGH),Camp C,9,45,64.0,0
+269,Triangle Generation Humanitaire (TGH),Camp C,8,29,320.0,0
+270,Triangle Generation Humanitaire (TGH),Camp C,10,40,64.0,0
+271,Triangle Generation Humanitaire (TGH),Camp C,9,30,288.0,0
+272,Triangle Generation Humanitaire (TGH),Camp C,7,62,16.0,0
+273,Triangle Generation Humanitaire (TGH),Camp C,9,33,64.0,0
+274,Triangle Generation Humanitaire (TGH),Camp C,8,18,24.0,1
+275,Triangle Generation Humanitaire (TGH),Camp C,12,22,72.0,0
+276,Triangle Generation Humanitaire (TGH),Camp C,6,35,16.0,0
+277,Triangle Generation Humanitaire (TGH),Camp C,8,27,16.0,0
+278,Triangle Generation Humanitaire (TGH),Camp C,0,35,240.0,1
+279,Triangle Generation Humanitaire (TGH),Camp C,7,68,16.0,0
+280,Save the Children (SCI),Camp B,7,20,32.0,0
+281,Save the Children (SCI),Camp B,5,28,342.0,0
+282,Save the Children (SCI),Camp B,4,25,64.0,0
+283,Save the Children (SCI),Camp B,8,49,120.0,0
+284,Save the Children (SCI),Camp B,12,38,48.0,0
+285,Save the Children (SCI),Camp B,5,21,48.0,0
+286,Save the Children (SCI),Camp B,11,20,40.0,0
+287,Save the Children (SCI),Camp B,7,35,720.0,0
+288,Save the Children (SCI),Camp B,7,28,72.0,0
+289,International Rescue Committee (IRC),Camp A,13,28,192.0,0
+290,International Rescue Committee (IRC),Camp A,7,28,432.0,1
+291,International Rescue Committee (IRC),Camp A,10,70,320.0,1
+292,International Rescue Committee (IRC),Camp A,9,37,256.0,0
+293,International Rescue Committee (IRC),Camp A,8,38,8.0,1
+294,International Rescue Committee (IRC),Camp A,7,75,128.0,1
+295,International Rescue Committee (IRC),Camp A,7,53,256.0,0
+296,International Rescue Committee (IRC),Camp A,22,53,768.0,0
+297,International Rescue Committee (IRC),Camp A,11,63,512.0,1
+298,International Rescue Committee (IRC),Camp A,10,29,64.0,1
+299,International Rescue Committee (IRC),Camp A,10,60,324.0,1
+300,International Rescue Committee (IRC),Camp A,12,35,376.0,1
+301,International Rescue Committee (IRC),Camp A,9,45,320.0,1
+302,International Rescue Committee (IRC),Camp A,8,37,128.0,1
+303,International Rescue Committee (IRC),Camp A,5,40,288.0,1
+304,International Rescue Committee (IRC),Camp A,7,23,96.0,1
+305,International Rescue Committee (IRC),Camp A,4,38,256.0,1
+306,International Rescue Committee (IRC),Camp A,9,19,180.0,1
+307,International Rescue Committee (IRC),Camp A,2,30,256.0,1
+308,International Rescue Committee (IRC),Camp A,10,26,192.0,1
+309,International Rescue Committee (IRC),Camp A,12,60,24.0,0
+310,International Rescue Committee (IRC),Camp A,23,60,192.0,0
+311,International Rescue Committee (IRC),Camp A,16,52,576.0,0
+312,International Rescue Committee (IRC),Camp A,13,55,288.0,0
+313,International Rescue Committee (IRC),Camp A,8,35,576.0,0
+314,International Rescue Committee (IRC),Camp A,7,26,576.0,1
+315,International Rescue Committee (IRC),Camp A,13,30,288.0,0
+316,International Rescue Committee (IRC),Camp A,30,50,288.0,0
+317,International Rescue Committee (IRC),Camp A,2,35,64.0,0
+318,International Rescue Committee (IRC),Camp A,8,38,96.0,1
+319,International Rescue Committee (IRC),Camp A,12,35,64.0,0
+320,International Rescue Committee (IRC),Camp A,5,25,48.0,1
+321,International Rescue Committee (IRC),Camp A,8,35,96.0,0
+322,International Rescue Committee (IRC),Camp A,5,45,72.0,1
+323,International Rescue Committee (IRC),Camp A,9,47,288.0,1
+324,International Rescue Committee (IRC),Camp A,7,40,48.0,1
+325,International Rescue Committee (IRC),Camp A,9,35,72.0,0
+326,Save the Children (SCI),Camp B,7,38,,0
+327,Save the Children (SCI),Camp B,9,37,,0
+328,Save the Children (SCI),Camp B,9,30,,1
+329,Save the Children (SCI),Camp B,7,35,,1
+330,Save the Children (SCI),Camp B,4,25,,1
+331,Save the Children (SCI),Camp B,10,43,,0
+332,Save the Children (SCI),Camp B,7,35,,0
+333,Save the Children (SCI),Camp B,9,35,,0
+334,Save the Children (SCI),Camp B,9,38,96.0,0
+335,Save the Children (SCI),Camp B,7,40,64.0,0
+336,Save the Children (SCI),Camp B,8,38,120.0,0
+337,Save the Children (SCI),Camp B,3,27,64.0,1
+338,Save the Children (SCI),Camp B,8,29,3.0,0
+339,Save the Children (SCI),Camp B,7,30,48.0,0
+340,Save the Children (SCI),Camp B,6,27,48.0,0
+341,Save the Children (SCI),Camp B,10,36,48.0,0
+342,Save the Children (SCI),Camp B,4,80,60.0,0
+343,Save the Children (SCI),Camp B,9,39,140.0,1
+344,International Rescue Committee (IRC),Camp A,8,50,192.0,1
+345,International Rescue Committee (IRC),Camp A,4,24,128.0,1
+346,International Rescue Committee (IRC),Camp A,8,30,128.0,1
+347,International Rescue Committee (IRC),Camp A,10,37,192.0,1
+348,International Rescue Committee (IRC),Camp A,5,28,192.0,0
+349,International Rescue Committee (IRC),Camp A,8,18,72.0,1
+350,International Rescue Committee (IRC),Camp A,7,27,122.0,1
+351,International Rescue Committee (IRC),Camp A,9,35,96.0,1
+352,International Rescue Committee (IRC),Camp A,11,55,,1
+353,International Rescue Committee (IRC),Camp A,8,29,37.0,1
+354,International Rescue Committee (IRC),Camp A,7,28,96.0,1
+355,International Rescue Committee (IRC),Camp A,7,32,,1
+356,International Rescue Committee (IRC),Camp A,3,19,208.0,1
+357,International Rescue Committee (IRC),Camp A,11,62,64.0,0
+358,International Rescue Committee (IRC),Camp A,7,30,8.0,1
+359,International Rescue Committee (IRC),Camp A,5,67,72.0,1
+360,International Rescue Committee (IRC),Camp A,16,45,160.0,0
+361,International Rescue Committee (IRC),Camp A,7,31,256.0,0
+362,International Rescue Committee (IRC),Camp A,18,42,1024.0,1
+363,International Rescue Committee (IRC),Camp A,20,50,704.0,0
+364,International Rescue Committee (IRC),Camp A,11,22,704.0,1
+365,International Rescue Committee (IRC),Camp A,9,28,16.0,0
+366,International Rescue Committee (IRC),Camp A,5,35,72.0,0
+367,International Rescue Committee (IRC),Camp A,5,65,48.0,1
+368,International Rescue Committee (IRC),Camp A,8,27,48.0,1
+369,International Rescue Committee (IRC),Camp A,13,22,96.0,0
+370,International Rescue Committee (IRC),Camp A,11,24,64.0,0
+371,International Rescue Committee (IRC),Camp A,16,28,84.0,0

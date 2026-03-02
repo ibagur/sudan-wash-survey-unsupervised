@@ -1,0 +1,43 @@
+========================================================================
+TabPFN Cluster Classifier — Evaluation Report
+========================================================================
+Dataset :  /Users/inigo/Documents/cursos/Data Science/master_viu/work/sudan-wash-survey-unsupervised/data/households_with_cluster.csv
+Device  :  mps
+Train N :  295   Test N: 74
+Features:  210
+
+Accuracy                    : 0.9459
+ROC-AUC (weighted OvR)      : 0.9875
+Matthews Correlation Coeff  : 0.8926
+
+Classification Report:
+--------------------------------------------------
+              precision    recall  f1-score   support
+
+   cluster_0       0.93      0.97      0.95        39
+   cluster_1       0.97      0.91      0.94        35
+
+    accuracy                           0.95        74
+   macro avg       0.95      0.94      0.95        74
+weighted avg       0.95      0.95      0.95        74
+
+Confusion Matrix (rows=actual, cols=predicted):
+--------------------------------------------------
+           cluster_0  cluster_1
+cluster_0         38          1
+cluster_1          3         32
+
+
+========================================================================
+SHAP Feature Importance — Top 10 (computed on 30 test samples)
+========================================================================
+  hh_s_2_3_in_the_last_30_days_was_the_latrine_you_used_damaged_non_functional_or_full  0.0424
+  hh_wq_1_3_1_with_your_permission_i_would_like_to_measure_the_chlorine_level_in_your_stored_water  0.0420
+  do_you_have_members_with_pregnant_or_lactating_women  0.0341
+  did_people_arrive_two_weeks_ago_into_tawila         0.0245
+  camp_name                                           0.0242
+  hh_h_6_1_which_of_the_following_is_your_biggest_wash_related_concern_right_now_for_your_household  0.0222
+  hh_ws_1_2_1_does_your_household_have_problems_related_to_access_to_water_if_yes_which_ones  0.0217
+  total_no_of_people_in_hh                            0.0206
+  name_of_the_organization                            0.0166
+  hh_s_2_2_where_do_children_under_5_who_are_living_in_this_household_usually_go_to_defecate_don_t_know  0.0128

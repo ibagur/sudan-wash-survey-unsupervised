@@ -1,0 +1,4 @@
+cluster,HH Size,Female-headed HH,Vulnerability Score (0-4),Children Ratio,Improved Water Source,Enough Water (Drinking),Enough Water (Domestic),Water Access Problems,Water Coping Strategies (#),Total Litres/Day,Litres/Person/Day,Containers Observed,Shared Sanitation (ordinal),Sanitation Problems,Feel Unsafe at Latrine,Sanitation Environment Risk,Open Defecation (practice),Handwashing Device (0-2),Water+Soap for Handwashing (0-2),Enough Soap,Hygiene Satisfaction (0-4),Hygiene Spending (ordinal),Hygiene Items Problems
+0,6.645,0.801,1.452,0.569,0.108,0.801,0.629,0.263,0.522,209.065,33.801,2.5,1.226,0.269,0.355,0.489,0.0,1.016,0.0,0.269,2.462,0.0,0.71
+1,7.206,0.778,1.984,0.647,0.063,0.571,0.349,0.714,1.079,135.698,20.378,2.46,2.238,0.937,0.619,1.619,0.111,1.0,0.0,0.048,2.127,0.0,0.952
+2,8.9,0.742,2.1,0.493,0.417,0.433,0.275,0.8,0.8,108.467,12.066,2.133,2.425,0.642,0.633,1.217,0.017,1.017,0.0,0.075,1.725,0.0,0.758

@@ -1,0 +1,7 @@
+Method,K,Silhouette,ARI vs PCA,NMI vs PCA,Direct Agreement
+PCA (all features),2,0.091,1.0,1.0,100.0%
+PCA (all features),3,0.092,1.0,1.0,100.0%
+MCA (categorical only),2,0.09,0.554,0.452,87.3%
+MCA (categorical only),3,0.089,0.62,0.638,87.3%
+FAMD (mixed),2,0.09,0.554,0.452,87.3%
+FAMD (mixed),3,0.086,0.522,0.549,81.8%
